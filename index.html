@@ -86,9 +86,27 @@ h1{font-family:"Noto Serif KR",serif;font-weight:600;font-size:clamp(28px,5vw,40
   border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s;white-space:nowrap}
 .toast.show{opacity:1}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:48px 0 0}
-@media (max-width:480px){
-  header{padding:48px 0 28px}
-  .grid{grid-template-columns:1fr}
+@media (max-width:600px){
+  header{padding:40px 0 20px}
+  .tabs{margin:20px 0 18px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .card{border-radius:14px}
+  .card:hover{transform:none}
+  .media{aspect-ratio:4/5}
+  .num{top:8px;left:8px;font-size:10px;padding:2px 7px}
+  .check{top:8px;right:8px;width:24px;height:24px}
+  .check svg{width:13px;height:13px}
+  .body{padding:9px 10px 10px;gap:3px}
+  .meta{gap:4px}
+  .chip{font-size:10.5px;padding:1px 7px}
+  .name{font-size:14px;line-height:1.35;margin:2px 0 0}
+  .brand{font-size:11px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .desc{display:none}
+  .actions{gap:5px;margin-top:6px}
+  .btn{padding:8px 4px;font-size:12px;border-radius:9px}
+  .ph-note{font-size:9.5px;bottom:8px;padding:0 6px}
+  .note{padding:12px 14px;font-size:13px;gap:10px;border-radius:12px}
+  .note svg{width:18px;height:18px}
 }
 </style>
 </head>
